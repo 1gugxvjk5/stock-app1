@@ -1,5 +1,5 @@
 {
-  "updateTime": "05:59",
+  "updateTime": "01:08",
   "marketEnv": "正常",
   "news": [
     {
@@ -38,12 +38,6 @@
     {
       "name": "平安银行",
       "code": "000001",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
-      "name": "万科A",
-      "code": "000002",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -110,12 +104,6 @@
     {
       "name": "泸州老窖",
       "code": "000568",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
-      "name": "古井贡酒",
-      "code": "000596",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -204,6 +192,12 @@
       "stateClass": "数据不足"
     },
     {
+      "name": "电投产融",
+      "code": "000958",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
       "name": "华东医药",
       "code": "000963",
       "decision": "数据不足",
@@ -228,8 +222,8 @@
       "stateClass": "数据不足"
     },
     {
-      "name": "华润三九",
-      "code": "000999",
+      "name": "华润新能源",
+      "code": "001248",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -240,8 +234,14 @@
       "stateClass": "数据不足"
     },
     {
-      "name": "国货航",
-      "code": "001391",
+      "name": "德明利",
+      "code": "001309",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
+      "name": "惠科股份",
+      "code": "001399",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -260,6 +260,12 @@
     {
       "name": "新和成",
       "code": "002001",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
+      "name": "大族激光",
+      "code": "002008",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -294,8 +300,26 @@
       "stateClass": "数据不足"
     },
     {
+      "name": "中材科技",
+      "code": "002080",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
+      "name": "电投能源",
+      "code": "002128",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
       "name": "宁波银行",
       "code": "002142",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
+      "name": "通富微电",
+      "code": "002156",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -326,6 +350,12 @@
     {
       "name": "歌尔股份",
       "code": "002241",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
+      "name": "光迅科技",
+      "code": "002281",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -362,6 +392,12 @@
     {
       "name": "北方华创",
       "code": "002371",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
+      "name": "宏桥控股",
+      "code": "002379",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -528,20 +564,8 @@
       "stateClass": "数据不足"
     },
     {
-      "name": "智飞生物",
-      "code": "300122",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
       "name": "汇川技术",
       "code": "300124",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
-      "name": "光线传媒",
-      "code": "300251",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -572,12 +596,6 @@
     {
       "name": "三环集团",
       "code": "300408",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
-      "name": "芒果超媒",
-      "code": "300413",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -624,8 +642,8 @@
       "stateClass": "数据不足"
     },
     {
-      "name": "亿联网络",
-      "code": "300628",
+      "name": "长川科技",
+      "code": "300604",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -654,20 +672,14 @@
       "stateClass": "数据不足"
     },
     {
-      "name": "新产业",
-      "code": "300832",
+      "name": "协创数据",
+      "code": "300857",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
     {
       "name": "安克创新",
       "code": "300866",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
-      "name": "爱美客",
-      "code": "300896",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -684,8 +696,8 @@
       "stateClass": "数据不足"
     },
     {
-      "name": "软通动力",
-      "code": "301236",
+      "name": "大族数控",
+      "code": "301200",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -698,6 +710,18 @@
     {
       "name": "江波龙",
       "code": "301308",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
+      "name": "鼎泰高科",
+      "code": "301377",
+      "decision": "数据不足",
+      "stateClass": "数据不足"
+    },
+    {
+      "name": "国际复材",
+      "code": "301526",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -828,20 +852,8 @@
       "stateClass": "数据不足"
     },
     {
-      "name": "国投资本",
-      "code": "600061",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
       "name": "宇通客车",
       "code": "600066",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
-      "name": "同仁堂",
-      "code": "600085",
       "decision": "数据不足",
       "stateClass": "数据不足"
     },
@@ -920,18 +932,6 @@
     {
       "name": "海航控股",
       "code": "600221",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
-      "name": "圆通速递",
-      "code": "600233",
-      "decision": "数据不足",
-      "stateClass": "数据不足"
-    },
-    {
-      "name": "恒瑞医药",
-      "code": "600276",
       "decision": "数据不足",
       "stateClass": "数据不足"
     }
